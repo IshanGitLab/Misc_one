@@ -1,0 +1,4636 @@
+[
+  {
+    "unitNumber": "101",
+    "lockSerialNumber": "PL000001",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "102",
+    "lockSerialNumber": "PL000002",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "103",
+    "lockSerialNumber": "PL000003",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "104",
+    "lockSerialNumber": "PL000004",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "105",
+    "lockSerialNumber": "PL000005",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "106",
+    "lockSerialNumber": "PL000006",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "107",
+    "lockSerialNumber": "PL000007",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "108",
+    "lockSerialNumber": "PL000008",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "109",
+    "lockSerialNumber": "PL000009",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "110",
+    "lockSerialNumber": "PL000010",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "111",
+    "lockSerialNumber": "PL000011",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "112",
+    "lockSerialNumber": "PL000012",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "113",
+    "lockSerialNumber": "PL000013",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "114",
+    "lockSerialNumber": "PL000014",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "115",
+    "lockSerialNumber": "PL000015",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "116",
+    "lockSerialNumber": "PL000016",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "117",
+    "lockSerialNumber": "PL000017",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "118",
+    "lockSerialNumber": "PL000018",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "119",
+    "lockSerialNumber": "PL000019",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "120",
+    "lockSerialNumber": "PL000020",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "121",
+    "lockSerialNumber": "PL000021",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "122",
+    "lockSerialNumber": "PL000022",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "123",
+    "lockSerialNumber": "PL000023",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "124",
+    "lockSerialNumber": "PL000024",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "125",
+    "lockSerialNumber": "PL000025",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "126",
+    "lockSerialNumber": "PL000026",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "127",
+    "lockSerialNumber": "PL000027",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "128",
+    "lockSerialNumber": "PL000028",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "129",
+    "lockSerialNumber": "PL000029",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "130",
+    "lockSerialNumber": "PL000030",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "131",
+    "lockSerialNumber": "PL000031",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "132",
+    "lockSerialNumber": "PL000032",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "133",
+    "lockSerialNumber": "PL000033",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "134",
+    "lockSerialNumber": "PL000034",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "135",
+    "lockSerialNumber": "PL000035",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "136",
+    "lockSerialNumber": "PL000036",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "137",
+    "lockSerialNumber": "PL000037",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "138",
+    "lockSerialNumber": "PL000038",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "139",
+    "lockSerialNumber": "PL000039",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "140",
+    "lockSerialNumber": "PL000040",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "201",
+    "lockSerialNumber": "PL000041",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "202",
+    "lockSerialNumber": "PL000042",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "203",
+    "lockSerialNumber": "PL000043",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "204",
+    "lockSerialNumber": "PL000044",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "205",
+    "lockSerialNumber": "PL000045",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "206",
+    "lockSerialNumber": "PL000046",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "207",
+    "lockSerialNumber": "PL000047",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "208",
+    "lockSerialNumber": "PL000048",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "209",
+    "lockSerialNumber": "PL000049",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "210",
+    "lockSerialNumber": "PL000050",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "211",
+    "lockSerialNumber": "PL000051",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "212",
+    "lockSerialNumber": "PL000052",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "213",
+    "lockSerialNumber": "PL000053",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "214",
+    "lockSerialNumber": "PL000054",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "215",
+    "lockSerialNumber": "PL000055",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "216",
+    "lockSerialNumber": "PL000056",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "217",
+    "lockSerialNumber": "PL000057",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "218",
+    "lockSerialNumber": "PL000058",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "219",
+    "lockSerialNumber": "PL000059",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "220",
+    "lockSerialNumber": "PL000060",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "221",
+    "lockSerialNumber": "PL000061",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "222",
+    "lockSerialNumber": "PL000062",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "223",
+    "lockSerialNumber": "PL000063",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "224",
+    "lockSerialNumber": "PL000064",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "225",
+    "lockSerialNumber": "PL000065",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "226",
+    "lockSerialNumber": "PL000066",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "227",
+    "lockSerialNumber": "PL000067",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "228",
+    "lockSerialNumber": "PL000068",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "229",
+    "lockSerialNumber": "PL000069",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "230",
+    "lockSerialNumber": "PL000070",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "231",
+    "lockSerialNumber": "PL000071",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "232",
+    "lockSerialNumber": "PL000072",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "233",
+    "lockSerialNumber": "PL000073",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "234",
+    "lockSerialNumber": "PL000074",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "235",
+    "lockSerialNumber": "PL000075",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "236",
+    "lockSerialNumber": "PL000076",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "237",
+    "lockSerialNumber": "PL000077",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "238",
+    "lockSerialNumber": "PL000078",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "239",
+    "lockSerialNumber": "PL000079",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "240",
+    "lockSerialNumber": "PL000080",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "241",
+    "lockSerialNumber": "PL000081",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "242",
+    "lockSerialNumber": "PL000082",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "243",
+    "lockSerialNumber": "PL000083",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "244",
+    "lockSerialNumber": "PL000084",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "245",
+    "lockSerialNumber": "PL000085",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "246",
+    "lockSerialNumber": "PL000086",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "247",
+    "lockSerialNumber": "PL000087",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "248",
+    "lockSerialNumber": "PL000088",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "249",
+    "lockSerialNumber": "PL000089",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "250",
+    "lockSerialNumber": "PL000090",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "251",
+    "lockSerialNumber": "PL000091",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "252",
+    "lockSerialNumber": "PL000092",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "253",
+    "lockSerialNumber": "PL000093",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "254",
+    "lockSerialNumber": "PL000094",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "255",
+    "lockSerialNumber": "PL000095",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "256",
+    "lockSerialNumber": "PL000096",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "257",
+    "lockSerialNumber": "PL000097",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "259",
+    "lockSerialNumber": "PL000098",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "260",
+    "lockSerialNumber": "PL000099",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "261",
+    "lockSerialNumber": "PL000100",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "262",
+    "lockSerialNumber": "PL000101",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "263",
+    "lockSerialNumber": "PL000102",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "265",
+    "lockSerialNumber": "PL000103",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "266",
+    "lockSerialNumber": "PL000104",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "267",
+    "lockSerialNumber": "PL000105",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "268",
+    "lockSerialNumber": "PL000106",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "269",
+    "lockSerialNumber": "PL000107",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "270",
+    "lockSerialNumber": "PL000108",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "271",
+    "lockSerialNumber": "PL000109",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "272",
+    "lockSerialNumber": "PL000110",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "273",
+    "lockSerialNumber": "PL000111",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "274",
+    "lockSerialNumber": "PL000112",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "275",
+    "lockSerialNumber": "PL000113",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "276",
+    "lockSerialNumber": "PL000114",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "277",
+    "lockSerialNumber": "PL000115",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "278",
+    "lockSerialNumber": "PL000116",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "279",
+    "lockSerialNumber": "PL000117",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "280",
+    "lockSerialNumber": "PL000118",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "281",
+    "lockSerialNumber": "PL000119",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "282",
+    "lockSerialNumber": "PL000120",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "283",
+    "lockSerialNumber": "PL000121",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "284",
+    "lockSerialNumber": "PL000122",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "285",
+    "lockSerialNumber": "PL000123",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "286",
+    "lockSerialNumber": "PL000124",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "287",
+    "lockSerialNumber": "PL000125",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "288",
+    "lockSerialNumber": "PL000126",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "289",
+    "lockSerialNumber": "PL000127",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "290",
+    "lockSerialNumber": "PL000128",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "291",
+    "lockSerialNumber": "PL000129",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "292",
+    "lockSerialNumber": "PL000130",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "293",
+    "lockSerialNumber": "PL000131",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "294",
+    "lockSerialNumber": "PL000132",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "295",
+    "lockSerialNumber": "PL000133",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "296",
+    "lockSerialNumber": "PL000134",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "297",
+    "lockSerialNumber": "PL000135",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "298",
+    "lockSerialNumber": "PL000136",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "299",
+    "lockSerialNumber": "PL000137",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "301",
+    "lockSerialNumber": "PL000138",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "302",
+    "lockSerialNumber": "PL000139",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "303",
+    "lockSerialNumber": "PL000140",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "304",
+    "lockSerialNumber": "PL000141",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "305",
+    "lockSerialNumber": "PL000142",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "306",
+    "lockSerialNumber": "PL000143",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "307",
+    "lockSerialNumber": "PL000144",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "308",
+    "lockSerialNumber": "PL000145",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "309",
+    "lockSerialNumber": "PL000146",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "310",
+    "lockSerialNumber": "PL000147",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "311",
+    "lockSerialNumber": "PL000148",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "312",
+    "lockSerialNumber": "PL000149",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "313",
+    "lockSerialNumber": "PL000150",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "314",
+    "lockSerialNumber": "PL000151",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "315",
+    "lockSerialNumber": "PL000152",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "316",
+    "lockSerialNumber": "PL000153",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "317",
+    "lockSerialNumber": "PL000154",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "318",
+    "lockSerialNumber": "PL000155",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "319",
+    "lockSerialNumber": "PL000156",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "320",
+    "lockSerialNumber": "PL000157",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "321",
+    "lockSerialNumber": "PL000158",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "322",
+    "lockSerialNumber": "PL000159",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "323",
+    "lockSerialNumber": "PL000160",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "324",
+    "lockSerialNumber": "PL000161",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "325",
+    "lockSerialNumber": "PL000162",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "326",
+    "lockSerialNumber": "PL000163",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "327",
+    "lockSerialNumber": "PL000164",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "328",
+    "lockSerialNumber": "PL000165",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "329",
+    "lockSerialNumber": "PL000166",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "330",
+    "lockSerialNumber": "PL000167",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "331",
+    "lockSerialNumber": "PL000168",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "332",
+    "lockSerialNumber": "PL000169",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "333",
+    "lockSerialNumber": "PL000170",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "334",
+    "lockSerialNumber": "PL000171",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "335",
+    "lockSerialNumber": "PL000172",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "336",
+    "lockSerialNumber": "PL000173",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "337",
+    "lockSerialNumber": "PL000174",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "339",
+    "lockSerialNumber": "PL000175",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "340",
+    "lockSerialNumber": "PL000176",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "341",
+    "lockSerialNumber": "PL000177",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "342",
+    "lockSerialNumber": "PL000178",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "343",
+    "lockSerialNumber": "PL000179",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "344",
+    "lockSerialNumber": "PL000180",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "345",
+    "lockSerialNumber": "PL000181",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "346",
+    "lockSerialNumber": "PL000182",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "347",
+    "lockSerialNumber": "PL000183",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "348",
+    "lockSerialNumber": "PL000184",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "349",
+    "lockSerialNumber": "PL000185",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "351",
+    "lockSerialNumber": "PL000186",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "352",
+    "lockSerialNumber": "PL000187",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "353",
+    "lockSerialNumber": "PL000188",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "355",
+    "lockSerialNumber": "PL000189",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "357",
+    "lockSerialNumber": "PL000190",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "358",
+    "lockSerialNumber": "PL000191",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "359",
+    "lockSerialNumber": "PL000192",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "361",
+    "lockSerialNumber": "PL000193",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "362",
+    "lockSerialNumber": "PL000194",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "363",
+    "lockSerialNumber": "PL000195",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "364",
+    "lockSerialNumber": "PL000196",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "365",
+    "lockSerialNumber": "PL000197",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "366",
+    "lockSerialNumber": "PL000198",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "367",
+    "lockSerialNumber": "PL000199",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "368",
+    "lockSerialNumber": "PL000200",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "369",
+    "lockSerialNumber": "PL000201",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "370",
+    "lockSerialNumber": "PL000202",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "371",
+    "lockSerialNumber": "PL000203",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "372",
+    "lockSerialNumber": "PL000204",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "373",
+    "lockSerialNumber": "PL000205",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "374",
+    "lockSerialNumber": "PL000206",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "375",
+    "lockSerialNumber": "PL000207",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "376",
+    "lockSerialNumber": "PL000208",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "377",
+    "lockSerialNumber": "PL000209",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "378",
+    "lockSerialNumber": "PL000210",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "379",
+    "lockSerialNumber": "PL000211",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "380",
+    "lockSerialNumber": "PL000212",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "381",
+    "lockSerialNumber": "PL000213",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "382",
+    "lockSerialNumber": "PL000214",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "383",
+    "lockSerialNumber": "PL000215",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "384",
+    "lockSerialNumber": "PL000216",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "385",
+    "lockSerialNumber": "PL000217",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "386",
+    "lockSerialNumber": "PL000218",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "387",
+    "lockSerialNumber": "PL000219",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "388",
+    "lockSerialNumber": "PL000220",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "389",
+    "lockSerialNumber": "PL000221",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "390",
+    "lockSerialNumber": "PL000222",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "391",
+    "lockSerialNumber": "PL000223",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "392",
+    "lockSerialNumber": "PL000224",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "393",
+    "lockSerialNumber": "PL000225",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "394",
+    "lockSerialNumber": "PL000226",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "395",
+    "lockSerialNumber": "PL000227",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "396",
+    "lockSerialNumber": "PL000228",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "397",
+    "lockSerialNumber": "PL000229",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "398",
+    "lockSerialNumber": "PL000230",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "399",
+    "lockSerialNumber": "PL000231",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "401",
+    "lockSerialNumber": "PL000232",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "402",
+    "lockSerialNumber": "PL000233",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "403",
+    "lockSerialNumber": "PL000234",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "404",
+    "lockSerialNumber": "PL000235",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "405",
+    "lockSerialNumber": "PL000236",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "406",
+    "lockSerialNumber": "PL000237",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "407",
+    "lockSerialNumber": "PL000238",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "408",
+    "lockSerialNumber": "PL000239",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "409",
+    "lockSerialNumber": "PL000240",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "410",
+    "lockSerialNumber": "PL000241",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "411",
+    "lockSerialNumber": "PL000242",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "412",
+    "lockSerialNumber": "PL000243",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "413",
+    "lockSerialNumber": "PL000244",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "414",
+    "lockSerialNumber": "PL000245",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "415",
+    "lockSerialNumber": "PL000246",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "416",
+    "lockSerialNumber": "PL000247",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "417",
+    "lockSerialNumber": "PL000248",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "418",
+    "lockSerialNumber": "PL000249",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "419",
+    "lockSerialNumber": "PL000250",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "420",
+    "lockSerialNumber": "PL000251",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "421",
+    "lockSerialNumber": "PL000252",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "422",
+    "lockSerialNumber": "PL000253",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "424",
+    "lockSerialNumber": "PL000254",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "426",
+    "lockSerialNumber": "PL000255",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "427",
+    "lockSerialNumber": "PL000256",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "428",
+    "lockSerialNumber": "PL000257",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "429",
+    "lockSerialNumber": "PL000258",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "430",
+    "lockSerialNumber": "PL000259",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "431",
+    "lockSerialNumber": "PL000260",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "432",
+    "lockSerialNumber": "PL000261",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "433",
+    "lockSerialNumber": "PL000262",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "434",
+    "lockSerialNumber": "PL000263",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "436",
+    "lockSerialNumber": "PL000264",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "438",
+    "lockSerialNumber": "PL000265",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "439",
+    "lockSerialNumber": "PL000266",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "440",
+    "lockSerialNumber": "PL000267",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "441",
+    "lockSerialNumber": "PL000268",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "442",
+    "lockSerialNumber": "PL000269",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "443",
+    "lockSerialNumber": "PL000270",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "444",
+    "lockSerialNumber": "PL000271",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "445",
+    "lockSerialNumber": "PL000272",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "446",
+    "lockSerialNumber": "PL000273",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "448",
+    "lockSerialNumber": "PL000274",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "449",
+    "lockSerialNumber": "PL000275",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "450",
+    "lockSerialNumber": "PL000276",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "451",
+    "lockSerialNumber": "PL000277",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "453",
+    "lockSerialNumber": "PL000278",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "454",
+    "lockSerialNumber": "PL000279",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "455",
+    "lockSerialNumber": "PL000280",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "456",
+    "lockSerialNumber": "PL000281",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "457",
+    "lockSerialNumber": "PL000282",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "458",
+    "lockSerialNumber": "PL000283",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "459",
+    "lockSerialNumber": "PL000284",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "460",
+    "lockSerialNumber": "PL000285",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "461",
+    "lockSerialNumber": "PL000286",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "463",
+    "lockSerialNumber": "PL000287",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "465",
+    "lockSerialNumber": "PL000288",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "466",
+    "lockSerialNumber": "PL000289",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "467",
+    "lockSerialNumber": "PL000290",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "468",
+    "lockSerialNumber": "PL000291",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "469",
+    "lockSerialNumber": "PL000292",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "470",
+    "lockSerialNumber": "PL000293",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "471",
+    "lockSerialNumber": "PL000294",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "472",
+    "lockSerialNumber": "PL000295",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "473",
+    "lockSerialNumber": "PL000296",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "475",
+    "lockSerialNumber": "PL000297",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "476",
+    "lockSerialNumber": "PL000298",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "477",
+    "lockSerialNumber": "PL000299",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "478",
+    "lockSerialNumber": "PL000300",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "479",
+    "lockSerialNumber": "PL000301",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "501",
+    "lockSerialNumber": "PL000302",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "502",
+    "lockSerialNumber": "PL000303",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "503",
+    "lockSerialNumber": "PL000304",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "504",
+    "lockSerialNumber": "PL000305",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "505",
+    "lockSerialNumber": "PL000306",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "506",
+    "lockSerialNumber": "PL000307",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "507",
+    "lockSerialNumber": "PL000308",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "508",
+    "lockSerialNumber": "PL000309",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "509",
+    "lockSerialNumber": "PL000310",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "510",
+    "lockSerialNumber": "PL000311",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "511",
+    "lockSerialNumber": "PL000312",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "512",
+    "lockSerialNumber": "PL000313",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "513",
+    "lockSerialNumber": "PL000314",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "514",
+    "lockSerialNumber": "PL000315",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "515",
+    "lockSerialNumber": "PL000316",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "516",
+    "lockSerialNumber": "PL000317",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "517",
+    "lockSerialNumber": "PL000318",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "518",
+    "lockSerialNumber": "PL000319",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "519",
+    "lockSerialNumber": "PL000320",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "520",
+    "lockSerialNumber": "PL000321",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "521",
+    "lockSerialNumber": "PL000322",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "522",
+    "lockSerialNumber": "PL000323",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "523",
+    "lockSerialNumber": "PL000324",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "524",
+    "lockSerialNumber": "PL000325",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "525",
+    "lockSerialNumber": "PL000326",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "526",
+    "lockSerialNumber": "PL000327",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "527",
+    "lockSerialNumber": "PL000328",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "528",
+    "lockSerialNumber": "PL000329",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "529",
+    "lockSerialNumber": "PL000330",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "530",
+    "lockSerialNumber": "PL000331",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "531",
+    "lockSerialNumber": "PL000332",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "532",
+    "lockSerialNumber": "PL000333",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "533",
+    "lockSerialNumber": "PL000334",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "534",
+    "lockSerialNumber": "PL000335",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "535",
+    "lockSerialNumber": "PL000336",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "536",
+    "lockSerialNumber": "PL000337",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "537",
+    "lockSerialNumber": "PL000338",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "538",
+    "lockSerialNumber": "PL000339",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "539",
+    "lockSerialNumber": "PL000340",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "540",
+    "lockSerialNumber": "PL000341",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "541",
+    "lockSerialNumber": "PL000342",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "542",
+    "lockSerialNumber": "PL000343",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "543",
+    "lockSerialNumber": "PL000344",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "544",
+    "lockSerialNumber": "PL000345",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "545",
+    "lockSerialNumber": "PL000346",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "546",
+    "lockSerialNumber": "PL000347",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "601",
+    "lockSerialNumber": "PL000348",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "602",
+    "lockSerialNumber": "PL000349",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "603",
+    "lockSerialNumber": "PL000350",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "604",
+    "lockSerialNumber": "PL000351",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "605",
+    "lockSerialNumber": "PL000352",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "606",
+    "lockSerialNumber": "PL000353",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "607",
+    "lockSerialNumber": "PL000354",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "608",
+    "lockSerialNumber": "PL000355",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "609",
+    "lockSerialNumber": "PL000356",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "610",
+    "lockSerialNumber": "PL000357",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "611",
+    "lockSerialNumber": "PL000358",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "612",
+    "lockSerialNumber": "PL000359",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "613",
+    "lockSerialNumber": "PL000360",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "614",
+    "lockSerialNumber": "PL000361",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "615",
+    "lockSerialNumber": "PL000362",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "616",
+    "lockSerialNumber": "PL000363",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "617",
+    "lockSerialNumber": "PL000364",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "618",
+    "lockSerialNumber": "PL000365",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "619",
+    "lockSerialNumber": "PL000366",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "620",
+    "lockSerialNumber": "PL000367",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "621",
+    "lockSerialNumber": "PL000368",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "622",
+    "lockSerialNumber": "PL000369",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "623",
+    "lockSerialNumber": "PL000370",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "624",
+    "lockSerialNumber": "PL000371",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "625",
+    "lockSerialNumber": "PL000372",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "626",
+    "lockSerialNumber": "PL000373",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "627",
+    "lockSerialNumber": "PL000374",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "628",
+    "lockSerialNumber": "PL000375",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "629",
+    "lockSerialNumber": "PL000376",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "630",
+    "lockSerialNumber": "PL000377",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "631",
+    "lockSerialNumber": "PL000378",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "632",
+    "lockSerialNumber": "PL000379",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "633",
+    "lockSerialNumber": "PL000380",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "634",
+    "lockSerialNumber": "PL000381",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "635",
+    "lockSerialNumber": "PL000382",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "636",
+    "lockSerialNumber": "PL000383",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "701",
+    "lockSerialNumber": "PL000384",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "702",
+    "lockSerialNumber": "PL000385",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "703",
+    "lockSerialNumber": "PL000386",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "704",
+    "lockSerialNumber": "PL000387",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "705",
+    "lockSerialNumber": "PL000388",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "706",
+    "lockSerialNumber": "PL000389",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "707",
+    "lockSerialNumber": "PL000390",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "708",
+    "lockSerialNumber": "PL000391",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "709",
+    "lockSerialNumber": "PL000392",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "710",
+    "lockSerialNumber": "PL000393",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "711",
+    "lockSerialNumber": "PL000394",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "712",
+    "lockSerialNumber": "PL000395",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "713",
+    "lockSerialNumber": "PL000396",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "714",
+    "lockSerialNumber": "PL000397",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "715",
+    "lockSerialNumber": "PL000398",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "716",
+    "lockSerialNumber": "PL000399",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "717",
+    "lockSerialNumber": "PL000400",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "718",
+    "lockSerialNumber": "PL000401",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "719",
+    "lockSerialNumber": "PL000402",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "720",
+    "lockSerialNumber": "PL000403",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "721",
+    "lockSerialNumber": "PL000404",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "722",
+    "lockSerialNumber": "PL000405",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "723",
+    "lockSerialNumber": "PL000406",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "724",
+    "lockSerialNumber": "PL000407",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "725",
+    "lockSerialNumber": "PL000408",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "726",
+    "lockSerialNumber": "PL000409",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "727",
+    "lockSerialNumber": "PL000410",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "728",
+    "lockSerialNumber": "PL000411",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "729",
+    "lockSerialNumber": "PL000412",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "730",
+    "lockSerialNumber": "PL000413",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "731",
+    "lockSerialNumber": "PL000414",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "732",
+    "lockSerialNumber": "PL000415",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "2100",
+    "lockSerialNumber": "PL000416",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "2101",
+    "lockSerialNumber": "PL000417",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "2102",
+    "lockSerialNumber": "PL000418",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A101",
+    "lockSerialNumber": "PL000419",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A102",
+    "lockSerialNumber": "PL000420",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A103",
+    "lockSerialNumber": "PL000421",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A104",
+    "lockSerialNumber": "PL000422",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A105",
+    "lockSerialNumber": "PL000423",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A106",
+    "lockSerialNumber": "PL000424",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A107",
+    "lockSerialNumber": "PL000425",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A108",
+    "lockSerialNumber": "PL000426",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A109",
+    "lockSerialNumber": "PL000427",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A110",
+    "lockSerialNumber": "PL000428",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A111",
+    "lockSerialNumber": "PL000429",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A112",
+    "lockSerialNumber": "PL000430",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A113",
+    "lockSerialNumber": "PL000431",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A114",
+    "lockSerialNumber": "PL000432",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A115",
+    "lockSerialNumber": "PL000433",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A116",
+    "lockSerialNumber": "PL000434",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A117",
+    "lockSerialNumber": "PL000435",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A118",
+    "lockSerialNumber": "PL000436",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A119",
+    "lockSerialNumber": "PL000437",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A120",
+    "lockSerialNumber": "PL000438",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A121",
+    "lockSerialNumber": "PL000439",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A122",
+    "lockSerialNumber": "PL000440",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A123",
+    "lockSerialNumber": "PL000441",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A124",
+    "lockSerialNumber": "PL000442",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A125",
+    "lockSerialNumber": "PL000443",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A126",
+    "lockSerialNumber": "PL000444",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A127",
+    "lockSerialNumber": "PL000445",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A128",
+    "lockSerialNumber": "PL000446",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A129",
+    "lockSerialNumber": "PL000447",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A130",
+    "lockSerialNumber": "PL000448",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A131",
+    "lockSerialNumber": "PL000449",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A132",
+    "lockSerialNumber": "PL000450",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A133",
+    "lockSerialNumber": "PL000451",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A134",
+    "lockSerialNumber": "PL000452",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A135",
+    "lockSerialNumber": "PL000453",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A136",
+    "lockSerialNumber": "PL000454",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A137",
+    "lockSerialNumber": "PL000455",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A138",
+    "lockSerialNumber": "PL000456",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A139",
+    "lockSerialNumber": "PL000457",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A140",
+    "lockSerialNumber": "PL000458",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A141",
+    "lockSerialNumber": "PL000459",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A142",
+    "lockSerialNumber": "PL000460",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A143",
+    "lockSerialNumber": "PL000461",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A144",
+    "lockSerialNumber": "PL000462",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A145",
+    "lockSerialNumber": "PL000463",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A146",
+    "lockSerialNumber": "PL000464",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A147",
+    "lockSerialNumber": "PL000465",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A148",
+    "lockSerialNumber": "PL000466",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A149",
+    "lockSerialNumber": "PL000467",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A150",
+    "lockSerialNumber": "PL000468",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A151",
+    "lockSerialNumber": "PL000469",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A152",
+    "lockSerialNumber": "PL000470",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A153",
+    "lockSerialNumber": "PL000471",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A154",
+    "lockSerialNumber": "PL000472",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A201",
+    "lockSerialNumber": "PL000473",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A202",
+    "lockSerialNumber": "PL000474",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A203",
+    "lockSerialNumber": "PL000475",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A204",
+    "lockSerialNumber": "PL000476",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A205",
+    "lockSerialNumber": "PL000477",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A206",
+    "lockSerialNumber": "PL000478",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A207",
+    "lockSerialNumber": "PL000479",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A208",
+    "lockSerialNumber": "PL000480",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A209",
+    "lockSerialNumber": "PL000481",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A210",
+    "lockSerialNumber": "PL000482",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A211",
+    "lockSerialNumber": "PL000483",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A212",
+    "lockSerialNumber": "PL000484",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A213",
+    "lockSerialNumber": "PL000485",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A214",
+    "lockSerialNumber": "PL000486",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A215",
+    "lockSerialNumber": "PL000487",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A216",
+    "lockSerialNumber": "PL000488",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A217",
+    "lockSerialNumber": "PL000489",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A218",
+    "lockSerialNumber": "PL000490",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A219",
+    "lockSerialNumber": "PL000491",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A220",
+    "lockSerialNumber": "PL000492",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A221",
+    "lockSerialNumber": "PL000493",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A222",
+    "lockSerialNumber": "PL000494",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A223",
+    "lockSerialNumber": "PL000495",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A224",
+    "lockSerialNumber": "PL000496",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A225",
+    "lockSerialNumber": "PL000497",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A226",
+    "lockSerialNumber": "PL000498",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A227",
+    "lockSerialNumber": "PL000499",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A228",
+    "lockSerialNumber": "PL000500",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A229",
+    "lockSerialNumber": "PL000501",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A230",
+    "lockSerialNumber": "PL000502",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A231",
+    "lockSerialNumber": "PL000503",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A232",
+    "lockSerialNumber": "PL000504",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A233",
+    "lockSerialNumber": "PL000505",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A234",
+    "lockSerialNumber": "PL000506",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A235",
+    "lockSerialNumber": "PL000507",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A236",
+    "lockSerialNumber": "PL000508",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A237",
+    "lockSerialNumber": "PL000509",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A238",
+    "lockSerialNumber": "PL000510",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A239",
+    "lockSerialNumber": "PL000511",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A240",
+    "lockSerialNumber": "PL000512",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A241",
+    "lockSerialNumber": "PL000513",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A242",
+    "lockSerialNumber": "PL000514",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A243",
+    "lockSerialNumber": "PL000515",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A244",
+    "lockSerialNumber": "PL000516",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A245",
+    "lockSerialNumber": "PL000517",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A246",
+    "lockSerialNumber": "PL000518",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A247",
+    "lockSerialNumber": "PL000519",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A248",
+    "lockSerialNumber": "PL000520",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A249",
+    "lockSerialNumber": "PL000521",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A250",
+    "lockSerialNumber": "PL000522",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A251",
+    "lockSerialNumber": "PL000523",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A252",
+    "lockSerialNumber": "PL000524",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A253",
+    "lockSerialNumber": "PL000525",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A254",
+    "lockSerialNumber": "PL000526",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A255",
+    "lockSerialNumber": "PL000527",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A256",
+    "lockSerialNumber": "PL000528",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A257",
+    "lockSerialNumber": "PL000529",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A258",
+    "lockSerialNumber": "PL000530",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A259",
+    "lockSerialNumber": "PL000531",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A260",
+    "lockSerialNumber": "PL000532",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A261",
+    "lockSerialNumber": "PL000533",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A262",
+    "lockSerialNumber": "PL000534",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A263",
+    "lockSerialNumber": "PL000535",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A264",
+    "lockSerialNumber": "PL000536",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A265",
+    "lockSerialNumber": "PL000537",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A266",
+    "lockSerialNumber": "PL000538",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A267",
+    "lockSerialNumber": "PL000539",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A268",
+    "lockSerialNumber": "PL000540",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A269",
+    "lockSerialNumber": "PL000541",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A270",
+    "lockSerialNumber": "PL000542",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A271",
+    "lockSerialNumber": "PL000543",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A272",
+    "lockSerialNumber": "PL000544",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A273",
+    "lockSerialNumber": "PL000545",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A274",
+    "lockSerialNumber": "PL000546",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A275",
+    "lockSerialNumber": "PL000547",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A276",
+    "lockSerialNumber": "PL000548",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A277",
+    "lockSerialNumber": "PL000549",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A278",
+    "lockSerialNumber": "PL000550",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A279",
+    "lockSerialNumber": "PL000551",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A280",
+    "lockSerialNumber": "PL000552",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A281",
+    "lockSerialNumber": "PL000553",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A282",
+    "lockSerialNumber": "PL000554",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A283",
+    "lockSerialNumber": "PL000555",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A284",
+    "lockSerialNumber": "PL000556",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A285",
+    "lockSerialNumber": "PL000557",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A286",
+    "lockSerialNumber": "PL000558",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A287",
+    "lockSerialNumber": "PL000559",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A288",
+    "lockSerialNumber": "PL000560",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A289",
+    "lockSerialNumber": "PL000561",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A290",
+    "lockSerialNumber": "PL000562",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A291",
+    "lockSerialNumber": "PL000563",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A292",
+    "lockSerialNumber": "PL000564",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A293",
+    "lockSerialNumber": "PL000565",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A294",
+    "lockSerialNumber": "PL000566",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A295",
+    "lockSerialNumber": "PL000567",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A296",
+    "lockSerialNumber": "PL000568",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A297",
+    "lockSerialNumber": "PL000569",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A298",
+    "lockSerialNumber": "PL000570",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A299",
+    "lockSerialNumber": "PL000571",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A301",
+    "lockSerialNumber": "PL000572",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A302",
+    "lockSerialNumber": "PL000573",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A303",
+    "lockSerialNumber": "PL000574",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A304",
+    "lockSerialNumber": "PL000575",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A305",
+    "lockSerialNumber": "PL000576",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A306",
+    "lockSerialNumber": "PL000577",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A307",
+    "lockSerialNumber": "PL000578",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A308",
+    "lockSerialNumber": "PL000579",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A309",
+    "lockSerialNumber": "PL000580",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A310",
+    "lockSerialNumber": "PL000581",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A311",
+    "lockSerialNumber": "PL000582",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A312",
+    "lockSerialNumber": "PL000583",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A313",
+    "lockSerialNumber": "PL000584",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A314",
+    "lockSerialNumber": "PL000585",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A315",
+    "lockSerialNumber": "PL000586",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A316",
+    "lockSerialNumber": "PL000587",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A317",
+    "lockSerialNumber": "PL000588",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A318",
+    "lockSerialNumber": "PL000589",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A319",
+    "lockSerialNumber": "PL000590",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A320",
+    "lockSerialNumber": "PL000591",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A321",
+    "lockSerialNumber": "PL000592",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A322",
+    "lockSerialNumber": "PL000593",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A323",
+    "lockSerialNumber": "PL000594",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A324",
+    "lockSerialNumber": "PL000595",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A325",
+    "lockSerialNumber": "PL000596",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A326",
+    "lockSerialNumber": "PL000597",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A327",
+    "lockSerialNumber": "PL000598",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A328",
+    "lockSerialNumber": "PL000599",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A329",
+    "lockSerialNumber": "PL000600",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A330",
+    "lockSerialNumber": "PL000601",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A331",
+    "lockSerialNumber": "PL000602",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A332",
+    "lockSerialNumber": "PL000603",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A333",
+    "lockSerialNumber": "PL000604",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A334",
+    "lockSerialNumber": "PL000605",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A335",
+    "lockSerialNumber": "PL000606",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A336",
+    "lockSerialNumber": "PL000607",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A337",
+    "lockSerialNumber": "PL000608",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A338",
+    "lockSerialNumber": "PL000609",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A339",
+    "lockSerialNumber": "PL000610",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A340",
+    "lockSerialNumber": "PL000611",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A341",
+    "lockSerialNumber": "PL000612",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A342",
+    "lockSerialNumber": "PL000613",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A343",
+    "lockSerialNumber": "PL000614",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A344",
+    "lockSerialNumber": "PL000615",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A345",
+    "lockSerialNumber": "PL000616",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A346",
+    "lockSerialNumber": "PL000617",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A347",
+    "lockSerialNumber": "PL000618",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A348",
+    "lockSerialNumber": "PL000619",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A349",
+    "lockSerialNumber": "PL000620",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A350",
+    "lockSerialNumber": "PL000621",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A351",
+    "lockSerialNumber": "PL000622",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A352",
+    "lockSerialNumber": "PL000623",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A353",
+    "lockSerialNumber": "PL000624",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A354",
+    "lockSerialNumber": "PL000625",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A355",
+    "lockSerialNumber": "PL000626",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A356",
+    "lockSerialNumber": "PL000627",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A357",
+    "lockSerialNumber": "PL000628",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A358",
+    "lockSerialNumber": "PL000629",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A359",
+    "lockSerialNumber": "PL000630",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A360",
+    "lockSerialNumber": "PL000631",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A361",
+    "lockSerialNumber": "PL000632",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A362",
+    "lockSerialNumber": "PL000633",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A363",
+    "lockSerialNumber": "PL000634",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A364",
+    "lockSerialNumber": "PL000635",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A365",
+    "lockSerialNumber": "PL000636",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A366",
+    "lockSerialNumber": "PL000637",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A367",
+    "lockSerialNumber": "PL000638",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A368",
+    "lockSerialNumber": "PL000639",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A369",
+    "lockSerialNumber": "PL000640",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A370",
+    "lockSerialNumber": "PL000641",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A371",
+    "lockSerialNumber": "PL000642",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A372",
+    "lockSerialNumber": "PL000643",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A373",
+    "lockSerialNumber": "PL000644",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A374",
+    "lockSerialNumber": "PL000645",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A375",
+    "lockSerialNumber": "PL000646",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A376",
+    "lockSerialNumber": "PL000647",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A377",
+    "lockSerialNumber": "PL000648",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A378",
+    "lockSerialNumber": "PL000649",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A379",
+    "lockSerialNumber": "PL000650",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A380",
+    "lockSerialNumber": "PL000651",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A381",
+    "lockSerialNumber": "PL000652",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A382",
+    "lockSerialNumber": "PL000653",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A383",
+    "lockSerialNumber": "PL000654",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A384",
+    "lockSerialNumber": "PL000655",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A385",
+    "lockSerialNumber": "PL000656",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A386",
+    "lockSerialNumber": "PL000657",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A387",
+    "lockSerialNumber": "PL000658",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A388",
+    "lockSerialNumber": "PL000659",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A389",
+    "lockSerialNumber": "PL000660",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A390",
+    "lockSerialNumber": "PL000661",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  },
+  {
+    "unitNumber": "A391",
+    "lockSerialNumber": "PL000662",
+    "status": "Installed",
+    "firmware": "1.0.0"
+    
+  }
+]
