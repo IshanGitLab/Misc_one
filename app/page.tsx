@@ -2,34 +2,21 @@
 
 import { useState } from "react";
 import FloorPlan from "../components/FloorPlan";
+import Navbar from "../components/Navbar";
+import Footer from "../components/Footer";
 
 export default function Home() {
   const [floor, setFloor] = useState("floor1");
 
   return (
-    <main style={{ padding: 24 }}>
-      <div
-        style={{
-          display: "flex",
-          justifyContent: "space-between",
-          alignItems: "center",
-          marginBottom: 20,
-        }}
-      >
-        <h1>NY42 Storage Viewer</h1>
+    <div className="flex min-h-screen flex-col">
+      <Navbar floor={floor} onFloorChange={setFloor} />
 
-        <select
-          value={floor}
-          onChange={(e) => setFloor(e.target.value)}
-          style={{ padding: 10, fontSize: 16 }}
-        >
-          <option value="floor1">Floor 1</option>
-          <option value="floor2">Floor 2</option>
-          <option value="floor3">Floor 3</option>
-        </select>
-      </div>
+      <main className="mx-auto w-full max-w-7xl flex-1 px-6 py-8">
+        <FloorPlan floor={floor} />
+      </main>
 
-      <FloorPlan floor={floor} />
-    </main>
+      <Footer />
+    </div>
   );
 }
